@@ -22,6 +22,9 @@
               
 * ACTIVITY DIAGRAMS:
 
-              * Level 0 dfd
-              * Level 1 dfd
-              * Level 2 dfd
+              * Login Activity
+              * Change Password
+              * Add source and destination
+              * Add ride
+              * Change Phone number Activity
+              * Logout
