@@ -3,9 +3,13 @@
 
 ## **Usecase diagrams-**
 ![usecase](https://user-images.githubusercontent.com/61965271/133987244-4e6996e7-fc85-441b-90b2-0a425dec34cc.png)
-![WhatsApp Image 2021-09-16 at 8 00 39 PM](https://user-images.githubusercontent.com/61965271/133987574-414716ff-d9db-4afa-a6d0-0b2c64f5f771.jpeg)
-![manage-profile-usecase](https://user-images.githubusercontent.com/61965271/133987615-49ae0c13-a36b-4a3b-838c-e0569df039ca.jpeg)
-![search-and-add-profile-usecase](https://user-images.githubusercontent.com/61965271/133987646-c7122dac-f3d1-4146-af1a-27f387f03997.jpeg)
+![use1](https://user-images.githubusercontent.com/80836467/134686539-a99a2d60-f429-4b3f-becd-b85d14c7ff85.jpeg)
+
+
+![use2](https://user-images.githubusercontent.com/80836467/134686578-3a9470d4-a7ec-488c-a028-921519fc1966.jpeg)
+
+
+![use3](https://user-images.githubusercontent.com/80836467/134686593-a9f12ba2-d10d-4ba4-8495-c9d2b603f939.jpeg)
 ## **Data flow diagrams-**
 ### **Level 0**
 ![Level 0 dfd](https://user-images.githubusercontent.com/61965271/133987709-a8bb0e52-1919-498d-9132-d393fbd0a60e.png)
