@@ -1,4 +1,4 @@
-
+# TABLE OF CONTENTS:
 
 * USECASE DIAGRAMS:
 
@@ -13,7 +13,7 @@
               * Level 1 dfd
               * Level 2 dfd
 
-*ENTITY RELATIONSHIP DIAGRAM:
+* ENTITY RELATIONSHIP DIAGRAM:
 
 * SEQUENCE DIAGRAMS:
 
