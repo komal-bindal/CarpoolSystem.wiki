@@ -23,9 +23,10 @@
 ![Sequence diagram (1)](https://user-images.githubusercontent.com/61965271/133987976-8054d859-9485-4d56-878d-44fb0c4ddcd3.png)
 ![Sequence diagram](https://user-images.githubusercontent.com/61965271/133988042-0bf36db7-cf16-4f06-8380-306ccf98ea2c.png)
 ## **Activity diagrams-**
-![Activity Diagram](https://user-images.githubusercontent.com/80836467/134686404-6b6aa003-5e47-45f7-858e-2b8c8d6978d2.png)
 ![Activ](https://user-images.githubusercontent.com/80836467/134686457-562621eb-cad2-4113-939f-f0c3cf62493c.jpeg)
 ![activ2](https://user-images.githubusercontent.com/80836467/134686510-7164129e-53bd-4248-b0e5-a47c1dd6e36b.jpeg)
 ![Activity diagram](https://user-images.githubusercontent.com/61965271/133988136-49fc7959-6c59-4fb4-88ba-bb0f4c15c03a.png)
 ![Activity diagram (1)](https://user-images.githubusercontent.com/61965271/133986897-6c9bb5a7-bd44-47bb-86c1-ddad1be1488c.png)
+![Activity Diagram](https://user-images.githubusercontent.com/80836467/134686404-6b6aa003-5e47-45f7-858e-2b8c8d6978d2.png)
+
 
